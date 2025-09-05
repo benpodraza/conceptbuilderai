@@ -1,0 +1,9 @@
+program:
+  controller: hello_controller
+  system: hello_system
+  agent: hello_agent
+  tools:
+    - hello_tool
+  context: hello_context
+  score: hello_score
+  prompt: hello_prompt
